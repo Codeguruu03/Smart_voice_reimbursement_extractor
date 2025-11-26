@@ -1,0 +1,8 @@
+=== 2025-11-25 17:46:44 ===
+MESSAGE: Exception occurred while processing invoice
+EXCEPTION: TesseractNotFoundError("tesseract is not installed or it's not in your PATH. See README file for more information.")
+
+=== 2025-11-25 17:46:55 ===
+MESSAGE: Exception occurred while processing invoice
+EXCEPTION: TesseractNotFoundError("tesseract is not installed or it's not in your PATH. See README file for more information.")
+
